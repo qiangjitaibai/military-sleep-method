@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美军睡眠法 — 两分钟入睡的技术</title>
+<style>
+  :root {
+    --bg: #0a0a0f; --card: #12121a; --border: #1e1e2e;
+    --text: #cdd6f4; --sub: #6c7086; --heading: #f5f5f9;
+    --acc: #89b4fa; --accent-glow: rgba(137,180,250,.08);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.85; min-height: 100vh;
+  }
+  .container { max-width: 740px; margin: 0 auto; padding: 64px 24px 60px; }
+  header { margin-bottom: 48px; }
+  header .tag { display: inline-block; background: rgba(137,180,250,.12); color: var(--acc); padding: 3px 14px; border-radius: 20px; font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-bottom: 16px; }
+  header h1 { font-size: 32px; color: var(--heading); font-weight: 700; letter-spacing: -.5px; line-height: 1.3; }
+  header .sub { color: var(--sub); font-size: 16px; margin-top: 8px; }
+
+  .intro { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px 32px; margin-bottom: 40px; }
+  .intro p { font-size: 15px; }
+  .highlight { color: var(--acc); font-weight: 700; }
+
+  section { margin-bottom: 44px; }
+  section h2 { font-size: 20px; color: var(--heading); margin-bottom: 18px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  section h3 { font-size: 16px; color: var(--acc); margin: 24px 0 10px; }
+
+  .steps { counter-reset: step; }
+  .step-card {
+    counter-increment: step; background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 24px 28px; margin-bottom: 16px; position: relative; transition: all .2s;
+  }
+  .step-card:hover { border-color: var(--acc); box-shadow: 0 4px 16px var(--accent-glow); transform: translateX(4px); }
+  .step-card::before {
+    content: "0" counter(step); position: absolute; top: 20px; right: 24px;
+    font-size: 48px; font-weight: 800; color: var(--accent-glow); line-height: 1; pointer-events: none;
+  }
+  .step-card h3 { margin-top: 0; font-size: 17px; }
+  .step-card p { color: var(--sub); font-size: 14px; line-height: 1.75; }
+
+  .science p, .science li { color: var(--sub); font-size: 14px; }
+  .science ul { margin: 8px 0 8px 22px; }
+  .science li { margin: 6px 0; }
+  .science strong { color: var(--heading); }
+
+  .tips { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px 28px; }
+  .tips h3 { margin-top: 0; }
+  .tips ul { margin: 8px 0 0 22px; }
+  .tips li { color: var(--sub); font-size: 14px; margin: 8px 0; }
+  .tips li strong { color: var(--heading); }
+
+  .practice-block {
+    background: linear-gradient(135deg, rgba(137,180,250,.06), rgba(166,227,161,.06));
+    border: 1px solid var(--border); border-radius: 14px; padding: 28px 32px; margin-top: 40px;
+  }
+  .practice-block h2 { border: none; padding: 0; }
+  .practice-block ol { margin: 10px 0 0 22px; }
+  .practice-block li { color: var(--sub); font-size: 14px; margin: 6px 0; }
+  .practice-block li strong { color: var(--heading); }
+
+  footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+  footer p { color: var(--sub); font-size: 12px; }
+
+  @media (max-width: 600px) {
+    .container { padding: 40px 16px 48px; }
+    header h1 { font-size: 26px; }
+    .intro, .step-card, .tips, .practice-block { padding: 20px 22px; }
+    .step-card::before { font-size: 56px; top: 16px; right: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <span class="tag">睡眠</span>
+    <h1>美军睡眠法<br>两分钟入睡的技术</h1>
+    <p class="sub">Military Sleep Method — 从战场到卧室的快速入眠方案</p>
+  </header>
+
+  <div class="intro">
+    <p>1981 年，一本叫 <em>Relax and Win: Championship Performance</em> 的书记录了一套由美国海军开发的入睡方法。它为飞行员设计——在炮火声和引擎轰鸣中也要能睡着。据测试，<span class="highlight">连续练习六周后，96% 的受试者能在两分钟内入睡</span>。</p>
+    <p>这套方法的核心很简单：<span class="highlight">先让身体完全瘫软，再让大脑停下来。</span>不是冥想，不是数羊，是生理层面的系统放松。</p>
+  </div>
+
+  <section>
+    <h2>四步操作</h2>
+    <div class="steps">
+      <div class="step-card">
+        <h3>放松面部</h3>
+        <p>闭眼。有意识地松开额头、眼皮、脸颊、舌头、下巴。不要咬紧牙，让整张脸像死了一样毫无表情——面部是全身最容易被忽略的紧张源。</p>
+      </div>
+      <div class="step-card">
+        <h3>下沉肩膀与手臂</h3>
+        <p>让肩膀像被地心引力往床里拽一样下沉。从惯用手开始，逐段放松上臂、前臂、手掌、手指。再换另一侧。如果中途感觉手还有力，从头再来一遍。</p>
+      </div>
+      <div class="step-card">
+        <h3>放松胸部与下半身</h3>
+        <p>缓慢深呼吸，感受胸腔不再紧绷。然后从大腿往下走——大腿、小腿、脚踝、脚趾。到这一步，你的身体应该像一袋土豆摊在床上。</p>
+      </div>
+      <div class="step-card">
+        <h3>清空大脑（最重要的一步）</h3>
+        <p>身体松了，脑子还在转——这是多数人失败的地方。在身体放松后，保持大脑空白 10 秒。如果有杂念，用这两个方法：<br><br>
+        <strong>意象法：</strong>想象自己躺在平静湖面的独木舟里，头顶只有蓝天；或者躺在漆黑房间的黑色天鹅绒吊床上。<br>
+        <strong>咒语法：</strong>在脑中反复默念「别想、别想、别想」（Don't think）。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="science">
+    <h2>为什么有效：三个机制</h2>
+    <ul>
+      <li><strong>副交感神经激活。</strong>逐步放松全身肌肉配合慢呼吸，向身体发出「你很安全」的物理信号。这会抑制交感神经（战斗/逃跑反应），激活副交感系统，让心率下降、肌肉松弛，把大脑推入睡模式。</li>
+      <li><strong>渐进式肌肉放松（PMR）。</strong>这是心理治疗中用来缓解焦虑的经典技术。有意识地感知一段肌肉、再释放它的张力，身体会在几轮后自动进入松弛状态。美军睡眠法的前三步就是 PMR 的实战版。</li>
+      <li><strong>认知转移（Cognitive Deflection）。</strong>第四步的「别想」不是让你清空大脑——你做不到。它做的是让你把注意力从「担心睡不着」「明天还有事」这些焦虑念头上移开，用一个中性的、无聊的意象占住认知通道。大脑一旦失去刺激，自然关机。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>注意事项</h2>
+    <div class="tips">
+      <ul>
+        <li><strong>这是技能，不是开关。</strong>第一次试没睡着太正常了——96% 是连续六周练习后的数据。前三周主要是身体在学怎么「真正放松」，很多人以为自己松了其实后槽牙还咬着。</li>
+        <li><strong>别盯着结果。</strong>一边做一边问「我睡着了吗」本身就是焦虑源。注意力放回「眉毛松了没」「肩膀沉了没」，结果会自己来。</li>
+        <li><strong>环境帮大忙。</strong>虽然这方法设计出来就是为了对抗恶劣环境，但如果有条件——关灯、降噪、放下手机——成功率会高很多。</li>
+        <li><strong>不是万能药。</strong>适用于压力性和焦虑性短期失眠。慢性失眠、睡眠呼吸暂停、或其他器质性问题请找医生。</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="practice-block">
+    <h2>今晚试试</h2>
+    <ol>
+      <li>关灯，躺平，手机扔一边</li>
+      <li>从脸开始，<strong>一块一块</strong>让肌肉松掉——别跳步骤</li>
+      <li>呼吸慢一点，感受床托着你</li>
+      <li>脑子还在想事？用「平静湖面 + 独木舟」画面盖住它</li>
+      <li>别计时。别想「成了没」。就做。六周后回来看这条。</li>
+    </ol>
+  </div>
+
+  <footer>
+    <p>来源：<em>Relax and Win: Championship Performance</em>（1981）· 美国海军飞行前学校训练方法 · 2026</p>
+  </footer>
+</div>
+</body>
+</html>
